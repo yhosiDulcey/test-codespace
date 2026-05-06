@@ -1,2 +1,2 @@
 # test-codespace
-Prueda de la herramienta codespace
+Prueba de la herramienta codespace
